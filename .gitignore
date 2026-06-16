@@ -1,0 +1,16 @@
+# Build outputs
+artifact/*
+!artifact/.gitkeep
+bin/
+obj/
+
+# IDE / local files
+.vs/
+.vscode/
+*.user
+*.suo
+*.rsuser
+
+# Temporary files
+.tmp/
+*.log

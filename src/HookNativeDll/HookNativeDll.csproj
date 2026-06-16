@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <!-- Native AOT hook DLL. This is the DLL loaded by SetWindowsHookEx. -->
+    <PublishAot>true</PublishAot>
+    <NativeLib>Shared</NativeLib>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+
+    <!-- Final native DLL output directory. -->
+    <PublishDir>$(RepositoryRoot)artifact\native\$(Configuration)\</PublishDir>
+  </PropertyGroup>
+
+</Project>
